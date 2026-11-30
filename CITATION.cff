@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software in research, please cite the associated article."
+title: "Battery SOH Foundation Model"
+type: software
+authors:
+  - family-names: Gong
+    given-names: Zihan
+repository-code: "https://github.com/asdstrind/battery-soh-foundation-model"
+preferred-citation:
+  type: article
+  title: "Generalized foundation model for lithium-ion battery state-of-health prediction with distribution metric learning"
+  authors:
+    - family-names: Gong
+      given-names: Zihan
+    - family-names: Li
+      given-names: Xiang
+    - family-names: Zhang
+      given-names: Wei
+    - family-names: Yang
+      given-names: Shaojie
+  journal: "Journal of Energy Storage"
+  volume: 150
+  year: 2026
+  doi: "10.1016/j.est.2026.120566"
+  url: "https://doi.org/10.1016/j.est.2026.120566"
